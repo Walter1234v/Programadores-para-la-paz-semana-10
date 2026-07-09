@@ -1,0 +1,10 @@
+Las metodologías ágiles ayudan a organizar mejor una comunidad porque permiten planificar las actividades de forma ordenada y establecer prioridades. 
+Trabajar por etapas facilita avanzar poco a poco y realizar mejoras cuando sea necesario.
+ Además, un backlog ayuda a identificar las tareas más importantes y distribuir mejor el trabajo entre los participantes. 
+La automatización con herramientas como n8n reduce el tiempo dedicado a tareas repetitivas, como el envío de notificaciones o recordatorios. 
+Telegram es un canal de comunicación rápido que facilita informar novedades y coordinar actividades entre los miembros de la comunidad.
+ Esto permite que todos estén enterados de los avances y de las tareas pendientes.
+ También mejora el seguimiento de los procesos y la colaboración entre los participantes. 
+Al utilizar estas herramientas de forma responsable, se protege la información sensible de las personas.
+ En conjunto, las metodologías ágiles, la automatización y Telegram contribuyen a una gestión más organizada, eficiente y transparente. 
+Por ello, son una buena opción para fortalecer la participación ciudadana y el trabajo comunitario.

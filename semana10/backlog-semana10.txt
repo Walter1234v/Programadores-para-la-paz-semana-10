@@ -1,0 +1,9 @@
+1. Como ciudadano quiero reportar un problema en mi comunidad para que las autoridades puedan conocer la situación.
+
+2. Como líder comunitario quiero recibir una notificación en Telegram cuando se registre un nuevo reporte para darle seguimiento.
+
+3. Como miembro del comité quiero consultar el historial de reportes para verificar el estado de cada caso.
+
+4. Como administrador quiero clasificar los reportes por prioridad para atender primero los más urgentes.
+
+5. Como ciudadano quiero recibir una confirmación de que mi reporte fue registrado correctamente.
